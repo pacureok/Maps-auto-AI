@@ -1,0 +1,14 @@
+{
+  "name": "Android-AI-Assistant",
+  "image": "mcr.microsoft.com/devcontainers/android:1-java-17",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "google.vscode-android",
+        "vscjava.vscode-java-pack",
+        "ms-vscode.cpptools"
+      ]
+    }
+  },
+  "postCreateCommand": "sdkmanager 'platform-tools' 'platforms;android-34' 'ndk;26.1.10909125' 'cmake;3.22.1'"
+}
