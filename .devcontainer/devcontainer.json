@@ -1,6 +1,6 @@
 {
-  "name": "Android-AI-Assistant",
-  "image": "mcr.microsoft.com/devcontainers/android:1-java-17",
+  "name": "Maps-auto-AI",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
   "customizations": {
     "vscode": {
       "extensions": [
